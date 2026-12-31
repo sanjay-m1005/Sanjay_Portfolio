@@ -17,10 +17,10 @@ export const PROFILE = {
   linkedin: "https://www.linkedin.com/in/sanjaymohan10",
   github: "https://github.com/sanjay-m1005",
   profileImage: "./images/profile.jpg",
-  resumeFile: "./M_Sanjay_DotNet_Resume_v10.pdf",
-  resumeDownloadName: "M_Sanjay_DotNet_Resume_v10.pdf",
+  resumeFile: "./M_SANJAY_DOTNET_RESUME.pdf",
+  resumeDownloadName: "M_SANJAY_DOTNET_RESUME.pdf",
   heroIntro:
-    "Entry-level .NET Full Stack Developer (B.E. ECE, 2026) with project experience in C#, ASP.NET Core (MVC, Web API), Entity Framework Core, SQL Server and React. Passionate about building responsive, user-friendly applications and solving real-world problems.",
+    "Entry-level .NET Full Stack Developer and B.E. ECE graduate (2026) with project experience in C#, ASP.NET Core (MVC and Web API), Entity Framework Core, SQL Server and React. Built and deployed a full-stack pharmacy inventory application with JWT-secured REST APIs and role-based access.",
   aboutSummary:
     "I am a B.E. ECE graduate (2026) from Rajalakshmi Engineering College, Thandalam, based in Chennai. I enjoy building responsive React interfaces, secure ASP.NET Core APIs, and database-driven SQL Server applications.",
   education: {
@@ -91,7 +91,7 @@ export const PROJECT_FILTERS = [
 export const PROJECTS = [
   {
     id: "muthu-medical",
-    title: "Muthu Medical & Stores",
+    title: "MediTrack",
     subtitle: "Cloud Pharmacy Inventory & Medicine Finder",
     filterGroup: "fullstack",
     categoryLabel: "Full Stack",
@@ -116,7 +116,7 @@ export const PROJECTS = [
   },
   {
     id: "live-token",
-    title: "LiveToken",
+    title: "QueueLess",
     subtitle: "Real-Time Queue & Token Management System",
     filterGroup: "fullstack",
     categoryLabel: "Full Stack",
@@ -141,8 +141,8 @@ export const PROJECTS = [
   },
   {
     id: "student-ms",
-    title: "StudentMS",
-    subtitle: "Student Records Management System",
+    title: "Student Management System",
+    subtitle: "WinForms Desktop Application • SQL Server",
     filterGroup: "desktop",
     categoryLabel: "Desktop",
     description:
