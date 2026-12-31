@@ -17,8 +17,8 @@ export const PROFILE = {
   linkedin: "https://www.linkedin.com/in/sanjaymohan10",
   github: "https://github.com/sanjay-m1005",
   profileImage: "./images/profile.jpg",
-  resumeFile: "./M_Sanjay_DotNet_Resume_v4.pdf",
-  resumeDownloadName: "M_Sanjay_DotNet_Resume_v4.pdf",
+  resumeFile: "./M_Sanjay_DotNet_Resume_v10.pdf",
+  resumeDownloadName: "M_Sanjay_DotNet_Resume_v10.pdf",
   heroIntro:
     "Entry-level .NET Full Stack Developer (B.E. ECE, 2026) with project experience in C#, ASP.NET Core (MVC, Web API), Entity Framework Core, SQL Server and React. Passionate about building responsive, user-friendly applications and solving real-world problems.",
   aboutSummary:
