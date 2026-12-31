@@ -153,7 +153,7 @@ export const PROJECTS = [
       "Parameterized queries preventing SQL injection",
     ],
     technologies: ["C#", ".NET 10", "WinForms", "ADO.NET", "SQL Server"],
-    githubUrl: null,
+    githubUrl: "https://github.com/sanjay-m1005/StudentMS",
     liveUrl: null,
   },
   {
@@ -177,7 +177,7 @@ export const PROJECTS = [
       "LocalStorage",
     ],
     githubUrl: "https://github.com/sanjay-m1005/Tech-Path-app-",
-    liveUrl: null,
+    liveUrl: "https://sanjay-m1005.github.io/Tech-Path-app-/",
   },
 ];
 
