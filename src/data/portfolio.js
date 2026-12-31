@@ -88,7 +88,6 @@ export const PROJECT_FILTERS = [
   { id: "desktop", label: "Desktop" },
 ];
 
-// Add `githubUrl` and `liveUrl` later once your projects are pushed to GitHub.
 export const PROJECTS = [
   {
     id: "muthu-medical",
@@ -96,8 +95,24 @@ export const PROJECTS = [
     subtitle: "Cloud Pharmacy Inventory & Medicine Finder",
     filterGroup: "fullstack",
     categoryLabel: "Full Stack",
-    githubUrl: null,
-    liveUrl: null,
+    description:
+      "Built and deployed a full-stack pharmacy inventory app for 2,000+ medicines with storage-box photo lookup, fast prefix search, and medicine alternatives.",
+    highlights: [
+      "JWT & role-based REST API security",
+      "Compressed box images from 1.64 MB to ~93 KB",
+      "EF Core migrations, indexing & Dockerized API",
+    ],
+    technologies: [
+      "React.js",
+      "ASP.NET Core Web API",
+      "EF Core",
+      "SQL Server",
+      "Cloudinary",
+      "JWT",
+      "Docker",
+    ],
+    githubUrl: "https://github.com/sanjay-m1005/muthu-medical",
+    liveUrl: "https://muthu-medical.vercel.app",
   },
   {
     id: "live-token",
@@ -105,7 +120,23 @@ export const PROJECTS = [
     subtitle: "Real-Time Queue & Token Management System",
     filterGroup: "fullstack",
     categoryLabel: "Full Stack",
-    githubUrl: null,
+    description:
+      "A real-time digital queue and smart token booking platform with separate Admin and User portals across 10 service sectors to reduce waiting time.",
+    highlights: [
+      "Live token movement & alerts using SignalR",
+      "Serializable transactions prevent double booking",
+      "Leaflet map search, GPS & Haversine distance sorting",
+    ],
+    technologies: [
+      "ASP.NET Core MVC",
+      "EF Core",
+      "SQL Server",
+      "Identity",
+      "SignalR",
+      "Leaflet.js",
+      "Bootstrap 5",
+    ],
+    githubUrl: "https://github.com/sanjay-m1005/Smart-Token-Booking-System",
     liveUrl: null,
   },
   {
@@ -114,6 +145,14 @@ export const PROJECTS = [
     subtitle: "Student Records Management System",
     filterGroup: "desktop",
     categoryLabel: "Desktop",
+    description:
+      "A Windows desktop application to manage student records with dashboard analytics, search, filtering, and secure admin authentication.",
+    highlights: [
+      "Full CRUD built with the Repository Pattern",
+      "Salted PBKDF2 (SHA-256) admin password hashing",
+      "Parameterized queries preventing SQL injection",
+    ],
+    technologies: ["C#", ".NET 10", "WinForms", "ADO.NET", "SQL Server"],
     githubUrl: null,
     liveUrl: null,
   },
@@ -123,7 +162,21 @@ export const PROJECTS = [
     subtitle: "Career Resource & Learning Hub",
     filterGroup: "frontend",
     categoryLabel: "Frontend",
-    githubUrl: null,
+    description:
+      "A React single-page app organizing 177 learning and career platforms across 10 categories with search, filtering, and personal study planning.",
+    highlights: [
+      "Task scheduling with reminders & calendar view",
+      "Progress dashboard for student study tracking",
+      "Global state via Context API, Hooks & LocalStorage",
+    ],
+    technologies: [
+      "React.js",
+      "Vite",
+      "React Router",
+      "Context API",
+      "LocalStorage",
+    ],
+    githubUrl: "https://github.com/sanjay-m1005/Tech-Path-app-",
     liveUrl: null,
   },
 ];
